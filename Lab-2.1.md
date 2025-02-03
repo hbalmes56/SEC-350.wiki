@@ -14,3 +14,13 @@
 
 ***
 
+# Apply Change to web01 and log01
+
+ - Very similarly, I was able to comment out a similar line in the **rsyslog.conf** file in web01
+ - Another similar line was found in the log01 config file. 
+ - Make sure to **sudo systemctl restart rsyslog** after each change
+ - Once more on log01 regular old **grep** was not working so I had to use **grep -a**
+
+***
+
+### END OF LAB
