@@ -153,7 +153,7 @@ _**log01:**_
 
  - in fw01, in vyos, I needed to type the following:
 
-**set system syslog host 172.16.50.5 facility authpriv level info **
+**set system syslog host 172.16.50.5 facility authpriv level info**
 
 **commit**
 
