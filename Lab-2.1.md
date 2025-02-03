@@ -17,9 +17,14 @@
 # Apply Change to web01 and log01
 
  - Very similarly, I was able to comment out a similar line in the **rsyslog.conf** file in web01
+
+![{69D47E86-C2E0-4E63-B13E-12AA147F805D}](https://github.com/user-attachments/assets/5ed9f683-17f4-481c-b045-3db8d00dbbe3)
+
  - Another similar line was found in the log01 config file. 
  - Make sure to **sudo systemctl restart rsyslog** after each change
  - Once more on log01 regular old **grep** was not working so I had to use **grep -a**
+
+![{1ABE2D6E-16B9-4AEC-9E56-C260E4EB778D}](https://github.com/user-attachments/assets/aac51ee5-279c-4670-8dc6-0272942fb376)
 
 ***
 
